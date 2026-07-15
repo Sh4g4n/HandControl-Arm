@@ -46,7 +46,7 @@ HandControl-Arm/
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/HandControl-Arm.git
+git clone https://github.com/Sh4g4n/HandControl-Arm.git
 cd HandControl-Arm
 ```
 
